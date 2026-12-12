@@ -1,4 +1,4 @@
-# Kripto sanal portföy – 12.12.2026
+# Kripto sanal portföy – 13.12.2026
 
 ⚠️ SAHTE PARA ile simülasyon. Borsa hesabı yok, gerçek emir verilmedi. Fiyatlar Binance halka açık verisi.
 
@@ -11,36 +11,36 @@ Yeni pozisyon açılmadı, kapanan pozisyon yok.
 |   |   |
 |---|---|
 | Başlangıç | 200,00 USDT |
-| Toplam değer | 308,70 USDT (+54,4%) |
-| Cüzdan bakiyesi | 267,20 USDT |
-| Açık pozisyon kâr/zarar | +41,50 USDT |
+| Toplam değer | 306,80 USDT (+53,4%) |
+| Cüzdan bakiyesi | 267,31 USDT |
+| Açık pozisyon kâr/zarar | +39,49 USDT |
 | Kullanılan teminat | 134,05 USDT |
-| Son 7 gün | -2,76 USDT |
+| Son 7 gün | +8,99 USDT |
 
 ## Açık pozisyonlar
 
 | Coin | Yön | Giriş | Şimdi | Stop | Hedef | Likidasyon | Kâr/Zarar |
 |---|---|---|---|---|---|---|---|
-| ADA | SHORT 3x | 0,14350 | 0,12490 | 0,16502 | 0,10045 | 0,19062 | +9,79 USDT (+38,9%) |
-| AVAX | SHORT 3x | 5,6300 | 5,6600 | 6,4745 | 3,9410 | 7,4785 | -0,48 USDT (-1,6%) |
-| DOGE | SHORT 3x | 0,04889 | 0,04720 | 0,05622 | 0,03422 | 0,06494 | +3,10 USDT (+10,4%) |
-| LINK | SHORT 3x | 9,2500 | 7,1900 | 10,5185 | 6,7130 | 12,2871 | +16,03 USDT (+66,8%) |
-| SOL | SHORT 3x | 69,0800 | 57,1400 | 78,9792 | 49,2815 | 91,7613 | +13,06 USDT (+51,9%) |
+| ADA | SHORT 3x | 0,14350 | 0,12450 | 0,16502 | 0,10045 | 0,19062 | +10,00 USDT (+39,7%) |
+| AVAX | SHORT 3x | 5,6300 | 5,7400 | 6,4745 | 3,9410 | 7,4785 | -1,75 USDT (-5,9%) |
+| DOGE | SHORT 3x | 0,04889 | 0,04761 | 0,05622 | 0,03422 | 0,06494 | +2,34 USDT (+7,9%) |
+| LINK | SHORT 3x | 9,2500 | 7,1640 | 10,5185 | 6,7130 | 12,2871 | +16,24 USDT (+67,7%) |
+| SOL | SHORT 3x | 69,0800 | 57,5100 | 78,9792 | 49,2815 | 91,7613 | +12,65 USDT (+50,2%) |
 
 ## Günlük sinyaller
 
 | Coin | Fiyat | Dünkü değişim | Trend | RSI | Sinyal | Durum |
 |---|---|---|---|---|---|---|
-| BTC | 46.778,48 | -7,0% | aşağı | 30 | SHORT | sırada (en fazla 5 pozisyon) |
-| ETH | 1.445,47 | -4,0% | aşağı | 34 | SHORT | sırada (en fazla 5 pozisyon) |
-| SOL | 57,1400 | -7,0% | aşağı | 32 | SHORT | SHORT açık |
-| BNB | 444,11 | -3,8% | aşağı | 27 | BEKLE | — |
-| XRP | 0,77330 | -4,2% | aşağı | 31 | SHORT | sırada (en fazla 5 pozisyon) |
-| ADA | 0,12490 | -4,9% | aşağı | 31 | SHORT | SHORT açık |
-| DOGE | 0,04720 | -4,9% | aşağı | 32 | SHORT | SHORT açık |
-| AVAX | 5,6600 | -3,3% | aşağı | 32 | SHORT | SHORT açık |
-| LINK | 7,1900 | -5,0% | aşağı | 30 | BEKLE | SHORT açık |
-| DOT | 0,53900 | -0,7% | aşağı | 27 | BEKLE | — |
+| BTC | 47.813,29 | +0,1% | aşağı | 30 | SHORT | sırada (en fazla 5 pozisyon) |
+| ETH | 1.463,12 | +0,0% | aşağı | 34 | SHORT | sırada (en fazla 5 pozisyon) |
+| SOL | 57,5100 | -1,1% | aşağı | 31 | SHORT | SHORT açık |
+| BNB | 450,54 | +1,2% | aşağı | 29 | BEKLE | — |
+| XRP | 0,78120 | -0,8% | aşağı | 30 | SHORT | sırada (en fazla 5 pozisyon) |
+| ADA | 0,12450 | +0,6% | aşağı | 32 | SHORT | SHORT açık |
+| DOGE | 0,04761 | +0,8% | aşağı | 33 | SHORT | SHORT açık |
+| AVAX | 5,7400 | +1,7% | aşağı | 34 | SHORT | SHORT açık |
+| LINK | 7,1640 | +0,8% | aşağı | 31 | SHORT | SHORT açık |
+| DOT | 0,54000 | +1,7% | aşağı | 30 | BEKLE | — |
 
 ## Kapanan işlemler (tümü)
 

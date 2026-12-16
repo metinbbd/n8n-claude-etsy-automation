@@ -1,19 +1,7 @@
 {
  "baslangic_bakiye": 200.0,
- "bakiye": 267.66810378884105,
+ "bakiye": 287.40914368441,
  "pozisyonlar": {
-  "LINK": {
-   "yon": "SHORT",
-   "giris": 9.25,
-   "miktar": 7.783783783783784,
-   "teminat": 24.0,
-   "stop": 10.518521579933923,
-   "hedef": 6.712956840132155,
-   "likidasyon": 12.287083333333333,
-   "acilis": 1795453200000,
-   "ucret": 0.036000000000000004,
-   "fonlama": 0.42408934054054065
-  },
   "ADA": {
    "yon": "SHORT",
    "giris": 0.1435,
@@ -24,7 +12,7 @@
    "likidasyon": 0.19061583333333332,
    "acilis": 1795539600000,
    "ucret": 0.03777,
-   "fonlama": 0.45377167526132406
+   "fonlama": 0.4663318452961672
   },
   "SOL": {
    "yon": "SHORT",
@@ -36,7 +24,7 @@
    "likidasyon": 91.76126666666667,
    "acilis": 1795539600000,
    "ucret": 0.03777,
-   "fonlama": 0.44867020179502026
+   "fonlama": 0.4606332533294731
   },
   "DOGE": {
    "yon": "SHORT",
@@ -48,7 +36,7 @@
    "likidasyon": 0.06494221666666668,
    "acilis": 1796670000000,
    "ucret": 0.04477500000000001,
-   "fonlama": 0.21781585907138482
+   "fonlama": 0.23379345469421156
   },
   "AVAX": {
    "yon": "SHORT",
@@ -60,7 +48,19 @@
    "likidasyon": 7.478516666666667,
    "acilis": 1796670000000,
    "ucret": 0.04476,
-   "fonlama": 0.22601176412078156
+   "fonlama": 0.2437488085257549
+  },
+  "DOT": {
+   "yon": "SHORT",
+   "giris": 0.527,
+   "miktar": 188.25426944971537,
+   "teminat": 33.07,
+   "stop": 0.60605,
+   "hedef": 0.3689,
+   "likidasyon": 0.7000316666666667,
+   "acilis": 1797440400000,
+   "ucret": 0.049605,
+   "fonlama": 0.0
   }
  },
  "hareketler": [
@@ -487,6 +487,22 @@
    "islem": "SHORT açıldı",
    "fiyat": 5.63,
    "teminat": 29.84
+  },
+  {
+   "gun": "2026-12-16",
+   "ts": 1797440399999,
+   "coin": "LINK",
+   "islem": "SHORT kapandı (hedef fiyata ulaştı)",
+   "fiyat": 6.712956840132155,
+   "net": 20.12049637451244
+  },
+  {
+   "gun": "2026-12-16",
+   "ts": 1797440400000,
+   "coin": "DOT",
+   "islem": "SHORT açıldı",
+   "fiyat": 0.527,
+   "teminat": 33.07
   }
  ],
  "islemler": [
@@ -753,6 +769,17 @@
    "neden": "hedef",
    "net": 16.986546609642428,
    "teminat": 23.1
+  },
+  {
+   "coin": "LINK",
+   "yon": "SHORT",
+   "giris": 9.25,
+   "cikis": 6.712956840132155,
+   "acilis": 1795453200000,
+   "kapanis": 1797440399999,
+   "neden": "hedef",
+   "net": 20.12049637451244,
+   "teminat": 24.0
   }
  ],
  "gecmis": [
@@ -1026,8 +1053,8 @@
   },
   {
    "gun": "2026-12-16",
-   "deger": 321.9418
+   "deger": 330.655
   }
  ],
- "son_kontrol": 1797386400000
+ "son_kontrol": 1797440400000
 }

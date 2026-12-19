@@ -1,19 +1,7 @@
 {
  "baslangic_bakiye": 200.0,
- "bakiye": 287.61419900231544,
+ "bakiye": 270.0732676100758,
  "pozisyonlar": {
-  "ADA": {
-   "yon": "SHORT",
-   "giris": 0.1435,
-   "miktar": 526.4111498257839,
-   "teminat": 25.18,
-   "stop": 0.16502499999999998,
-   "hedef": 0.10044999999999998,
-   "likidasyon": 0.19061583333333332,
-   "acilis": 1795539600000,
-   "ucret": 0.03777,
-   "fonlama": 0.49941152195121946
-  },
   "SOL": {
    "yon": "SHORT",
    "giris": 69.08,
@@ -24,7 +12,7 @@
    "likidasyon": 91.76126666666667,
    "acilis": 1795539600000,
    "ucret": 0.03777,
-   "fonlama": 0.4911696531557614
+   "fonlama": 0.5102208674001157
   },
   "DOGE": {
    "yon": "SHORT",
@@ -36,31 +24,43 @@
    "likidasyon": 0.06494221666666668,
    "acilis": 1796670000000,
    "ucret": 0.04477500000000001,
-   "fonlama": 0.2755498742074044
+   "fonlama": 0.30207601656780525
   },
-  "AVAX": {
+  "BTC": {
    "yon": "SHORT",
-   "giris": 5.63,
-   "miktar": 15.900532859680284,
-   "teminat": 29.84,
-   "stop": 6.474499999999999,
-   "hedef": 3.941,
-   "likidasyon": 7.478516666666667,
-   "acilis": 1796670000000,
-   "ucret": 0.04476,
-   "fonlama": 0.2904757044404973
+   "giris": 47169.41,
+   "miktar": 0.001763643005074687,
+   "teminat": 27.73,
+   "stop": 53355.55176410754,
+   "hedef": 34797.126471784926,
+   "likidasyon": 62656.69961666667,
+   "acilis": 1797678000000,
+   "ucret": 0.041595,
+   "fonlama": 0.0
   },
-  "DOT": {
+  "XRP": {
    "yon": "SHORT",
-   "giris": 0.527,
-   "miktar": 188.25426944971537,
-   "teminat": 33.07,
-   "stop": 0.60605,
-   "hedef": 0.3689,
-   "likidasyon": 0.7000316666666667,
-   "acilis": 1797440400000,
-   "ucret": 0.049605,
-   "fonlama": 0.05295592599620493
+   "giris": 0.7974,
+   "miktar": 104.32656132430398,
+   "teminat": 27.73,
+   "stop": 0.895088505683672,
+   "hedef": 0.602022988632656,
+   "likidasyon": 1.059213,
+   "acilis": 1797678000000,
+   "ucret": 0.041595,
+   "fonlama": 0.0
+  },
+  "BNB": {
+   "yon": "SHORT",
+   "giris": 456.5,
+   "miktar": 0.18216867469879516,
+   "teminat": 27.72,
+   "stop": 507.9704120919052,
+   "hedef": 353.55917581618957,
+   "likidasyon": 606.3841666666667,
+   "acilis": 1797678000000,
+   "ucret": 0.04158,
+   "fonlama": 0.0
   }
  },
  "hareketler": [
@@ -503,6 +503,54 @@
    "islem": "SHORT açıldı",
    "fiyat": 0.527,
    "teminat": 33.07
+  },
+  {
+   "gun": "2026-12-19",
+   "ts": 1797678000000,
+   "coin": "ADA",
+   "islem": "SHORT kapandı (trend bozuldu)",
+   "fiyat": 0.1356,
+   "net": 4.6054448111498205
+  },
+  {
+   "gun": "2026-12-19",
+   "ts": 1797678000000,
+   "coin": "AVAX",
+   "islem": "SHORT kapandı (trend bozuldu)",
+   "fiyat": 6.181,
+   "net": -8.535625466429842
+  },
+  {
+   "gun": "2026-12-19",
+   "ts": 1797678000000,
+   "coin": "DOT",
+   "islem": "SHORT kapandı (trend bozuldu)",
+   "fiyat": 0.595,
+   "net": -12.82084994117646
+  },
+  {
+   "gun": "2026-12-19",
+   "ts": 1797678000000,
+   "coin": "BTC",
+   "islem": "SHORT açıldı",
+   "fiyat": 47169.41,
+   "teminat": 27.73
+  },
+  {
+   "gun": "2026-12-19",
+   "ts": 1797678000000,
+   "coin": "XRP",
+   "islem": "SHORT açıldı",
+   "fiyat": 0.7974,
+   "teminat": 27.73
+  },
+  {
+   "gun": "2026-12-19",
+   "ts": 1797678000000,
+   "coin": "BNB",
+   "islem": "SHORT açıldı",
+   "fiyat": 456.5,
+   "teminat": 27.72
   }
  ],
  "islemler": [
@@ -780,6 +828,39 @@
    "neden": "hedef",
    "net": 20.12049637451244,
    "teminat": 24.0
+  },
+  {
+   "coin": "ADA",
+   "yon": "SHORT",
+   "giris": 0.1435,
+   "cikis": 0.1356,
+   "acilis": 1795539600000,
+   "kapanis": 1797678000000,
+   "neden": "trend",
+   "net": 4.6054448111498205,
+   "teminat": 25.18
+  },
+  {
+   "coin": "AVAX",
+   "yon": "SHORT",
+   "giris": 5.63,
+   "cikis": 6.181,
+   "acilis": 1796670000000,
+   "kapanis": 1797678000000,
+   "neden": "trend",
+   "net": -8.535625466429842,
+   "teminat": 29.84
+  },
+  {
+   "coin": "DOT",
+   "yon": "SHORT",
+   "giris": 0.527,
+   "cikis": 0.595,
+   "acilis": 1797440400000,
+   "kapanis": 1797678000000,
+   "neden": "trend",
+   "net": -12.82084994117646,
+   "teminat": 33.07
   }
  ],
  "gecmis": [
@@ -1062,7 +1143,11 @@
   {
    "gun": "2026-12-18",
    "deger": 306.3441
+  },
+  {
+   "gun": "2026-12-19",
+   "deger": 277.1964
   }
  ],
- "son_kontrol": 1797595200000
+ "son_kontrol": 1797678000000
 }

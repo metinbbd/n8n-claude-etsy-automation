@@ -1,6 +1,6 @@
 {
  "baslangic_bakiye": 200.0,
- "bakiye": 270.0732676100758,
+ "bakiye": 267.98772440693233,
  "pozisyonlar": {
   "SOL": {
    "yon": "SHORT",
@@ -12,19 +12,7 @@
    "likidasyon": 91.76126666666667,
    "acilis": 1795539600000,
    "ucret": 0.03777,
-   "fonlama": 0.5102208674001157
-  },
-  "DOGE": {
-   "yon": "SHORT",
-   "giris": 0.04889,
-   "miktar": 1831.6629167518922,
-   "teminat": 29.85,
-   "stop": 0.056223499999999996,
-   "hedef": 0.034222999999999996,
-   "likidasyon": 0.06494221666666668,
-   "acilis": 1796670000000,
-   "ucret": 0.04477500000000001,
-   "fonlama": 0.30207601656780525
+   "fonlama": 0.5299369386218875
   },
   "BTC": {
    "yon": "SHORT",
@@ -36,7 +24,7 @@
    "likidasyon": 62656.69961666667,
    "acilis": 1797678000000,
    "ucret": 0.041595,
-   "fonlama": 0.0
+   "fonlama": 0.02484633140143156
   },
   "XRP": {
    "yon": "SHORT",
@@ -48,7 +36,7 @@
    "likidasyon": 1.059213,
    "acilis": 1797678000000,
    "ucret": 0.041595,
-   "fonlama": 0.0
+   "fonlama": 0.024776515048908952
   },
   "BNB": {
    "yon": "SHORT",
@@ -60,7 +48,7 @@
    "likidasyon": 606.3841666666667,
    "acilis": 1797678000000,
    "ucret": 0.04158,
-   "fonlama": 0.0
+   "fonlama": 0.02480590843373494
   }
  },
  "hareketler": [
@@ -551,6 +539,14 @@
    "islem": "SHORT açıldı",
    "fiyat": 456.5,
    "teminat": 27.72
+  },
+  {
+   "gun": "2026-12-20",
+   "ts": 1797768000000,
+   "coin": "DOGE",
+   "islem": "SHORT kapandı (trend bozuldu)",
+   "fiyat": 0.05007,
+   "net": -1.9223870126815312
   }
  ],
  "islemler": [
@@ -861,6 +857,17 @@
    "neden": "trend",
    "net": -12.82084994117646,
    "teminat": 33.07
+  },
+  {
+   "coin": "DOGE",
+   "yon": "SHORT",
+   "giris": 0.04889,
+   "cikis": 0.05007,
+   "acilis": 1796670000000,
+   "kapanis": 1797768000000,
+   "neden": "trend",
+   "net": -1.9223870126815312,
+   "teminat": 29.85
   }
  ],
  "gecmis": [
@@ -1147,7 +1154,11 @@
   {
    "gun": "2026-12-19",
    "deger": 277.1964
+  },
+  {
+   "gun": "2026-12-20",
+   "deger": 281.542
   }
  ],
- "son_kontrol": 1797678000000
+ "son_kontrol": 1797768000000
 }

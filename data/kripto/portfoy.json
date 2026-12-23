@@ -1,6 +1,6 @@
 {
  "baslangic_bakiye": 200.0,
- "bakiye": 268.15316843929486,
+ "bakiye": 265.3648319174535,
  "pozisyonlar": {
   "SOL": {
    "yon": "SHORT",
@@ -12,7 +12,7 @@
    "likidasyon": 91.76126666666667,
    "acilis": 1795539600000,
    "ucret": 0.03777,
-   "fonlama": 0.5683728891140705
+   "fonlama": 0.5877598123914302
   },
   "BTC": {
    "yon": "SHORT",
@@ -24,7 +24,7 @@
    "likidasyon": 62656.69961666667,
    "acilis": 1797678000000,
    "ucret": 0.041595,
-   "fonlama": 0.07316903159081277
+   "fonlama": 0.09804237671215307
   },
   "XRP": {
    "yon": "SHORT",
@@ -36,7 +36,7 @@
    "likidasyon": 1.059213,
    "acilis": 1797678000000,
    "ucret": 0.041595,
-   "fonlama": 0.07251426297968397
+   "fonlama": 0.09650102595936795
   },
   "BNB": {
    "yon": "SHORT",
@@ -48,19 +48,19 @@
    "likidasyon": 606.3841666666667,
    "acilis": 1797678000000,
    "ucret": 0.04158,
-   "fonlama": 0.07344858795180721
+   "fonlama": 0.09816705542168673
   },
-  "DOGE": {
+  "DOT": {
    "yon": "SHORT",
-   "giris": 0.04785,
-   "miktar": 1831.974921630094,
-   "teminat": 29.22,
-   "stop": 0.05445279618912698,
-   "hedef": 0.03464440762174603,
-   "likidasyon": 0.06356075,
-   "acilis": 1797865200000,
-   "ucret": 0.04383,
-   "fonlama": 0.026134954231974927
+   "giris": 0.552,
+   "miktar": 152.33695652173913,
+   "teminat": 28.03,
+   "stop": 0.6348,
+   "hedef": 0.3864,
+   "likidasyon": 0.7332400000000001,
+   "acilis": 1798030800000,
+   "ucret": 0.042045000000000006,
+   "fonlama": 0.0
   }
  },
  "hareketler": [
@@ -567,6 +567,22 @@
    "islem": "SHORT açıldı",
    "fiyat": 0.04785,
    "teminat": 29.22
+  },
+  {
+   "gun": "2026-12-23",
+   "ts": 1798030800000,
+   "coin": "DOGE",
+   "islem": "SHORT kapandı (trend bozuldu)",
+   "fiyat": 0.04939,
+   "net": -2.856952066457692
+  },
+  {
+   "gun": "2026-12-23",
+   "ts": 1798030800000,
+   "coin": "DOT",
+   "islem": "SHORT açıldı",
+   "fiyat": 0.552,
+   "teminat": 28.03
   }
  ],
  "islemler": [
@@ -888,6 +904,17 @@
    "neden": "trend",
    "net": -1.9223870126815312,
    "teminat": 29.85
+  },
+  {
+   "coin": "DOGE",
+   "yon": "SHORT",
+   "giris": 0.04785,
+   "cikis": 0.04939,
+   "acilis": 1797865200000,
+   "kapanis": 1798030800000,
+   "neden": "trend",
+   "net": -2.856952066457692,
+   "teminat": 29.22
   }
  ],
  "gecmis": [
@@ -1186,7 +1213,11 @@
   {
    "gun": "2026-12-22",
    "deger": 293.7041
+  },
+  {
+   "gun": "2026-12-23",
+   "deger": 280.2259
   }
  ],
- "son_kontrol": 1797944400000
+ "son_kontrol": 1798030800000
 }

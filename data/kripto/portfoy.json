@@ -1,55 +1,7 @@
 {
  "baslangic_bakiye": 200.0,
- "bakiye": 265.48368664514754,
+ "bakiye": 261.378347448487,
  "pozisyonlar": {
-  "SOL": {
-   "yon": "SHORT",
-   "giris": 69.08,
-   "miktar": 1.0935147654892876,
-   "teminat": 25.18,
-   "stop": 78.97923745294737,
-   "hedef": 49.28152509410525,
-   "likidasyon": 91.76126666666667,
-   "acilis": 1795539600000,
-   "ucret": 0.03777,
-   "fonlama": 0.6071729800231616
-  },
-  "BTC": {
-   "yon": "SHORT",
-   "giris": 47169.41,
-   "miktar": 0.001763643005074687,
-   "teminat": 27.73,
-   "stop": 53355.55176410754,
-   "hedef": 34797.126471784926,
-   "likidasyon": 62656.69961666667,
-   "acilis": 1797678000000,
-   "ucret": 0.041595,
-   "fonlama": 0.12300954411407733
-  },
-  "XRP": {
-   "yon": "SHORT",
-   "giris": 0.7974,
-   "miktar": 104.32656132430398,
-   "teminat": 27.73,
-   "stop": 0.895088505683672,
-   "hedef": 0.602022988632656,
-   "likidasyon": 1.059213,
-   "acilis": 1797678000000,
-   "ucret": 0.041595,
-   "fonlama": 0.12077990331075998
-  },
-  "BNB": {
-   "yon": "SHORT",
-   "giris": 456.5,
-   "miktar": 0.18216867469879516,
-   "teminat": 27.72,
-   "stop": 507.9704120919052,
-   "hedef": 353.55917581618957,
-   "likidasyon": 606.3841666666667,
-   "acilis": 1797678000000,
-   "ucret": 0.04158,
-   "fonlama": 0.12299846746987951
-  },
   "DOT": {
    "yon": "SHORT",
    "giris": 0.552,
@@ -60,7 +12,7 @@
    "likidasyon": 0.7332400000000001,
    "acilis": 1798030800000,
    "ucret": 0.042045000000000006,
-   "fonlama": 0.025364103260869568
+   "fonlama": 0.05132232065217392
   }
  },
  "hareketler": [
@@ -583,6 +535,38 @@
    "islem": "SHORT açıldı",
    "fiyat": 0.552,
    "teminat": 28.03
+  },
+  {
+   "gun": "2026-12-25",
+   "ts": 1798203600000,
+   "coin": "SOL",
+   "islem": "SHORT kapandı (trend bozuldu)",
+   "fiyat": 62.26,
+   "net": 8.013304632889403
+  },
+  {
+   "gun": "2026-12-25",
+   "ts": 1798203600000,
+   "coin": "BTC",
+   "islem": "SHORT kapandı (trend bozuldu)",
+   "fiyat": 50273.54,
+   "net": -5.411318785818176
+  },
+  {
+   "gun": "2026-12-25",
+   "ts": 1798203600000,
+   "coin": "XRP",
+   "islem": "SHORT kapandı (trend bozuldu)",
+   "fiyat": 0.8283,
+   "net": -3.162152679458243
+  },
+  {
+   "gun": "2026-12-25",
+   "ts": 1798203600000,
+   "coin": "BNB",
+   "islem": "SHORT kapandı (trend bozuldu)",
+   "fiyat": 472.0,
+   "net": -2.7597096867469877
   }
  ],
  "islemler": [
@@ -915,6 +899,50 @@
    "neden": "trend",
    "net": -2.856952066457692,
    "teminat": 29.22
+  },
+  {
+   "coin": "SOL",
+   "yon": "SHORT",
+   "giris": 69.08,
+   "cikis": 62.26,
+   "acilis": 1795539600000,
+   "kapanis": 1798203600000,
+   "neden": "trend",
+   "net": 8.013304632889403,
+   "teminat": 25.18
+  },
+  {
+   "coin": "BTC",
+   "yon": "SHORT",
+   "giris": 47169.41,
+   "cikis": 50273.54,
+   "acilis": 1797678000000,
+   "kapanis": 1798203600000,
+   "neden": "trend",
+   "net": -5.411318785818176,
+   "teminat": 27.73
+  },
+  {
+   "coin": "XRP",
+   "yon": "SHORT",
+   "giris": 0.7974,
+   "cikis": 0.8283,
+   "acilis": 1797678000000,
+   "kapanis": 1798203600000,
+   "neden": "trend",
+   "net": -3.162152679458243,
+   "teminat": 27.73
+  },
+  {
+   "coin": "BNB",
+   "yon": "SHORT",
+   "giris": 456.5,
+   "cikis": 472.0,
+   "acilis": 1797678000000,
+   "kapanis": 1798203600000,
+   "neden": "trend",
+   "net": -2.7597096867469877,
+   "teminat": 27.72
   }
  ],
  "gecmis": [
@@ -1221,7 +1249,11 @@
   {
    "gun": "2026-12-24",
    "deger": 269.9659
+  },
+  {
+   "gun": "2026-12-25",
+   "deger": 257.8746
   }
  ],
- "son_kontrol": 1798117200000
+ "son_kontrol": 1798203600000
 }

@@ -1,6 +1,6 @@
 {
  "baslangic_bakiye": 200.0,
- "bakiye": 261.378347448487,
+ "bakiye": 261.3642313180522,
  "pozisyonlar": {
   "DOT": {
    "yon": "SHORT",
@@ -12,7 +12,19 @@
    "likidasyon": 0.7332400000000001,
    "acilis": 1798030800000,
    "ucret": 0.042045000000000006,
-   "fonlama": 0.05132232065217392
+   "fonlama": 0.0766711902173913
+  },
+  "AVAX": {
+   "yon": "SHORT",
+   "giris": 5.725,
+   "miktar": 13.786899563318777,
+   "teminat": 26.31,
+   "stop": 6.427366743066039,
+   "hedef": 4.320266513867921,
+   "likidasyon": 7.604708333333333,
+   "acilis": 1798286400000,
+   "ucret": 0.039465,
+   "fonlama": 0.0
   }
  },
  "hareketler": [
@@ -567,6 +579,14 @@
    "islem": "SHORT kapandı (trend bozuldu)",
    "fiyat": 472.0,
    "net": -2.7597096867469877
+  },
+  {
+   "gun": "2026-12-26",
+   "ts": 1798286400000,
+   "coin": "AVAX",
+   "islem": "SHORT açıldı",
+   "fiyat": 5.725,
+   "teminat": 26.31
   }
  ],
  "islemler": [
@@ -1253,7 +1273,11 @@
   {
    "gun": "2026-12-25",
    "deger": 257.8746
+  },
+  {
+   "gun": "2026-12-26",
+   "deger": 263.0399
   }
  ],
- "son_kontrol": 1798203600000
+ "son_kontrol": 1798286400000
 }
